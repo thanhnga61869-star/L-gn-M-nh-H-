@@ -1,0 +1,5 @@
+{
+  "name": "Đọc số tiền bằng chữ (luongha86)",
+  "description": "A smart application that converts currency amounts into written text in both Vietnamese and English using Gemini AI.",
+  "requestFramePermissions": []
+}
